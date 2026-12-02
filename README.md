@@ -5,6 +5,12 @@ Denavit-Hartenberg (DH) parameters. The project includes an interactive 3D simul
 models, a numerical inverse-kinematics solver that makes the pen tip trace a tilted ellipse in space, and an
 analytical solver that returns all 8 inverse-kinematics solutions for a point.
 
+![The arm with its pen tip on the target ellipse](docs/arm.png)
+
+*The image is a browser render built from the STL files in `models/` with the same DH transforms as the MATLAB
+simulator (it is not a MATLAB screenshot). The pen tip sits on one point of the target ellipse, and the joint angles
+were found with the same kind of numerical search the animation uses.*
+
 ## What's inside
 
 | File | What it does |
